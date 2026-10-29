@@ -1,4 +1,4 @@
-# 🎵 Music Playlist Web App — TIW Final Project (A.Y. 2024–2025)
+# 🎵 Music Playlist Web App — Final Project (A.Y. 2024–2025)
 
 Web application project developed for the **Tecnologie Informatiche per il Web** (*Web Information Technologies*) course at **Politecnico di Milano**.
 
