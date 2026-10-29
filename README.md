@@ -5,7 +5,6 @@ Web application project developed for the **Tecnologie Informatiche per il Web**
 * **University:** Politecnico di Milano — Department of Electronics, Information and Bioengineering (DEIB)
 * **Professor:** Prof. Piero Fraternali
 * **Authors:** [Gabriele Martorano](https://github.com/gabrielemartorano04) & [Luca Lorusso](https://github.com/Luc4Lo)
-* **Course:** Tecnologie Informatiche per il Web (TIW)
 * **Topic:** Music Playlist
 
 ---
