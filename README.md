@@ -1,22 +1,17 @@
 # 🎵 Music Playlist Web App — Final Project (A.Y. 2024–2025)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-gabrielemartorano04.github.io-d95d16?style=flat-square)](https://gabrielemartorano04.github.io/)
-[![Stack](https://img.shields.io/badge/Stack-Java_%7C_Servlets_%7C_SQL-111318?style=flat-square)](#)
-[![Frontend](https://img.shields.io/badge/Frontend-Thymeleaf_%7C_JavaScript-262a34?style=flat-square)](#)
-[![A.Y.](https://img.shields.io/badge/A.Y.-2024--2025-3f4654?style=flat-square)](#)
-
-> **Course:** Web Technologies (TIW) — Politecnico di Milano · **Deliverable:** [report.pdf](./report.pdf)
-
 Web application project developed for the **Tecnologie Informatiche per il Web** (*Web Information Technologies*) course at **Politecnico di Milano**.
 
 * **University:** Politecnico di Milano — Department of Electronics, Information and Bioengineering (DEIB)
+* **Course:** Tecnologie Informatiche per il Web (Web Information Technologies)
 * **Professor:** Prof. Piero Fraternali
 * **Authors:** [Gabriele Martorano](https://github.com/gabrielemartorano04) & [Luca Lorusso](https://github.com/Luc4Lo)
 * **Topic:** Music Playlist
+* **Report:** [report.pdf](./report.pdf)
 
 ---
 
-## 📋 Project Overview
+## 🎯 Project Overview
 
 The project consists of a web application for managing personal music playlists. Users can register, log in, upload new songs (with metadata like album, artist, year, genre, and cover image), create custom playlists, and add or play songs.
 
@@ -37,6 +32,17 @@ As required by the course specifications, the repository contains two distinct i
 
 ---
 
+## 🛠️ Tech Stack
+
+| Category | Technology |
+| :--- | :--- |
+| **Backend** | Java EE (Servlets), JDBC |
+| **Frontend (Pure HTML)** | Thymeleaf, HTML5, CSS3 |
+| **Frontend (RIA)** | HTML5, CSS3, Vanilla JavaScript (AJAX) |
+| **Database & Server** | MySQL Server 8.0+, Apache Tomcat 9.x |
+
+---
+
 ## 🗄️ Database Schema
 
 The relational database (MySQL) is structured around 4 main entities to ensure data normalization and integrity:
@@ -47,12 +53,12 @@ The relational database (MySQL) is structured around 4 main entities to ensure d
 
 ---
 
-## 📁 Repository Structure
+## 📂 Repository Structure
 
 The codebase follows the standard structure for Java Web projects (Eclipse/IntelliJ):
 
 ```text
-.
+project_TIW/
 ├── src/main/java/it/polimi/tiw/project/ # Backend source code (MVC Architecture)
 │ ├── beans/ # Data models (User.java, Song.java, Playlist.java, Genres.java)
 │ ├── controller/ # Routing Servlets (LoginServlet, PlaylistServlet, etc.)
@@ -69,7 +75,7 @@ The codebase follows the standard structure for Java Web projects (Eclipse/Intel
 
 ---
 
-## 🚀 Setup & Execution
+## 🚀 Getting Started
 
 ### Prerequisites
 * **Java Development Kit (JDK):** Version 11 or higher.
@@ -88,11 +94,3 @@ The codebase follows the standard structure for Java Web projects (Eclipse/Intel
 3. **Run the App:**
 * Deploy the projects on Tomcat and start the server.
 * Access the applications at `http://localhost:8080/project_TIW_PureHTML/` and `http://localhost:8080/project_TIW_RIA/` (URLs may vary depending on your Tomcat configuration).
-
----
-
-<p align="center">
-  Featured in <a href="https://gabrielemartorano04.github.io/"><strong>Gabriele Martorano's Engineering Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/gabrielemartorano/">LinkedIn</a> ·
-  <a href="https://github.com/gabrielemartorano04">GitHub</a>
-</p>
